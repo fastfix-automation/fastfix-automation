@@ -1,0 +1,28 @@
+{
+  "summary": "Add extra security to your Teneriffe home with professional deadbolt installation. Tap Call to talk to FastFix Locksmith Brisbane.",
+  "image_url": "https://fastfix-automation.github.io/fastfix-automation/images/16_Deadbolt_Installation_Teneriffe.png",
+  "cta": {
+    "actionType": "CALL"
+  },
+  "publish_at": "2026-11-22T23:00:00Z",
+  "result": {
+    "name": "accounts/115928455367162539836/locations/9010701955233232352/localPosts/731766475041666524",
+    "languageCode": "en",
+    "summary": "Add extra security to your Teneriffe home with professional deadbolt installation. Tap Call to talk to FastFix Locksmith Brisbane.",
+    "callToAction": {
+      "actionType": "CALL"
+    },
+    "state": "PROCESSING",
+    "updateTime": "2026-11-23T03:56:51.447103484Z",
+    "createTime": "2026-11-23T03:56:51.447103484Z",
+    "searchUrl": "https://local.google.com/place?id=13286917434322931730&use=posts&lpsid=CAIQACoeChxtc3BfaDpqWWladi0xY2FiVExncnFfOG9EU1BR",
+    "media": [
+      {
+        "name": "accounts/115928455367162539836/locations/9010701955233232352/media/localPosts/AF1QipOSn8HXksYnhK1Kefu4Clq2TthSc9IChlvXFWQc",
+        "mediaFormat": "PHOTO",
+        "googleUrl": "https://lh3.googleusercontent.com/p/AF1QipOSn8HXksYnhK1Kefu4Clq2TthSc9IChlvXFWQc"
+      }
+    ],
+    "topicType": "STANDARD"
+  }
+}
