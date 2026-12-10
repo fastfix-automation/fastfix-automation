@@ -5,5 +5,9 @@
     "facebook",
     "instagram"
   ],
-  "publish_at": "2026-12-09T23:00:00Z"
+  "publish_at": "2026-12-09T23:00:00Z",
+  "results": {
+    "facebook_post_id": "1399439873246044_122127424053489298",
+    "instagram_media_id": "17882731614563491"
+  }
 }
