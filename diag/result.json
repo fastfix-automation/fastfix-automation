@@ -1,0 +1,17 @@
+{
+ "page": {
+  "status": 200,
+  "error": "",
+  "ok": true
+ },
+ "ig": {
+  "status": 200,
+  "error": "",
+  "ok": true
+ },
+ "debug": {
+  "status": 200,
+  "error": "",
+  "ok": true
+ }
+}
