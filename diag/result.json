@@ -1,0 +1,14 @@
+{
+ "page_lookup": {
+  "status": 200,
+  "has_page_token": true,
+  "error": ""
+ },
+ "trial": {
+  "status": 200,
+  "id": "1399439873246044_122128044759489298",
+  "error": "",
+  "status_type": "shared_story",
+  "permalink_url": "https://www.facebook.com/122127881907489298/posts/122128044759489298"
+ }
+}
