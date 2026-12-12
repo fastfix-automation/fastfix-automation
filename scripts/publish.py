@@ -28,9 +28,25 @@ import requests
 
 GRAPH_API = "https://graph.facebook.com/v21.0"
 
-PAGE_TOKEN = os.environ["META_PAGE_ACCESS_TOKEN"]
+_SECRET_TOKEN = os.environ["META_PAGE_ACCESS_TOKEN"]
 FB_PAGE_ID = os.environ["FB_PAGE_ID"]
 IG_USER_ID = os.environ["IG_USER_ID"]
+
+
+def _resolve_page_token(token: str) -> str:
+    """The secret may be a System User token (since 2026-12-13). Page posting needs a Page
+    access token, which Meta returns from the Page node when asked with the System User token.
+    If the secret is already a Page token the lookup returns no access_token and we keep it."""
+    try:
+        r = requests.get(f"{GRAPH_API}/{FB_PAGE_ID}", params={"fields": "access_token", "access_token": token}, timeout=30)
+        if r.ok and r.json().get("access_token"):
+            return r.json()["access_token"]
+    except Exception:
+        pass
+    return token
+
+
+PAGE_TOKEN = _resolve_page_token(_SECRET_TOKEN)
 
 ROOT = Path(__file__).resolve().parent.parent
 QUEUE_DIR = ROOT / "queue"
