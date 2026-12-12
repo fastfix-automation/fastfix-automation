@@ -1,7 +1,8 @@
 import os,json,requests
-T=os.environ['T'];P=os.environ['P'];I=os.environ['I'];G="https://graph.facebook.com/v21.0"
-def g(path,**p):
-    r=requests.get(f"{G}/{path}",params={**p,"access_token":T},timeout=60);j=r.json()
-    return {"status":r.status_code,"error":(j.get("error",{}).get("message","")[:200] if isinstance(j,dict) else ""),"ok":"error" not in j}
-out={"page":g(P,fields="id,name"),"ig":g(I,fields="id,username"),"debug":g("debug_token",input_token=T)}
+T=os.environ['T'];P=os.environ['P'];G="https://graph.facebook.com/v21.0"
+out={}
+r=requests.get(f"{G}/debug_token",params={"input_token":T,"access_token":T},timeout=60).json().get("data",{})
+out["type"]=r.get("type");out["scopes"]=r.get("scopes");out["expires_at"]=r.get("expires_at");out["is_valid"]=r.get("is_valid")
+out["granular"]=[{"scope":x.get("scope"),"targets":len(x.get("target_ids",[]) or [])} for x in r.get("granular_scopes",[])]
+out["page_in_targets"]=any(P in (x.get("target_ids") or []) for x in r.get("granular_scopes",[]))
 json.dump(out,open("diag/result.json","w"),indent=1)

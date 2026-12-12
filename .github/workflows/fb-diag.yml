@@ -16,7 +16,7 @@ jobs:
           T: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
           P: ${{ secrets.FB_PAGE_ID }}
           I: ${{ secrets.IG_USER_ID }}
-        run: python diag/trial.py
+        run: python diag/diag.py
       - run: |
           git config user.name "Claude"; git config user.email noreply@anthropic.com
           git add diag/result.json; git commit -m "Token check result" || true
