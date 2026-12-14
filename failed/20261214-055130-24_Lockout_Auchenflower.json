@@ -5,5 +5,10 @@
     "facebook",
     "instagram"
   ],
-  "publish_at": "2026-12-13T23:00:00Z"
+  "publish_at": "2026-12-13T23:00:00Z",
+  "errors": {
+    "facebook": "500 Internal Server Error for https://graph.facebook.com/v21.0/1399439873246044/photos -> {'error': {'message': 'An unexpected error has occurred. Please retry your request later.', 'type': 'OAuthException', 'is_transient': True, 'code': 2, 'fbtrace_id': 'AwHT-P43bJZY7e7MxOLZw_8'}}",
+    "instagram": "500 Internal Server Error for https://graph.facebook.com/v21.0/17841414569163122/media -> {'error': {'message': 'An unknown error has occurred.', 'type': 'OAuthException', 'code': 1, 'fbtrace_id': 'An85CPqHIJ73WXbM5-0XUHa'}}"
+  },
+  "partial_results": {}
 }
