@@ -7,9 +7,9 @@ on:
       - "gbp_queue/**.json"
   workflow_dispatch: {}
   schedule:
-    # Hourly, offset from the FB/IG publish.yml cron, so scheduled GBP posts
-    # go out on time even if nothing new was pushed that day.
-    - cron: "35 * * * *"
+    # Every 5 minutes, offset from the FB/IG publish.yml cron, so scheduled GBP posts
+    # go out within minutes of the set time.
+    - cron: "1-56/5 * * * *"
 
 permissions:
   contents: write

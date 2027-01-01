@@ -7,9 +7,10 @@ on:
       - "queue/**.json"
   workflow_dispatch: {}
   schedule:
-    # Runs hourly so scheduled posts (queue files with a future "publish_at") go out
-    # automatically at the right time, even if nothing was just pushed.
-    - cron: "5 * * * *"
+    # Every 5 minutes (off the :00 peak) so scheduled posts (queue files with a future
+    # "publish_at") go out within minutes of the set time. GitHub delays hourly crons
+    # by up to hours; a tighter schedule makes each missed run matter less.
+    - cron: "3-58/5 * * * *"
 
 permissions:
   contents: write
